@@ -33,7 +33,7 @@ def set_bg_from_local(image_file):
     )
 
 
-#set_bg_from_local("assets/harry_bg.webp")
+set_bg_from_local("assets/harry_bg.webp")
 
 
 def set_sidebar_background(image_path):
@@ -55,11 +55,11 @@ def set_sidebar_background(image_path):
     )
 
 
-#set_sidebar_background("assets/bg.avif")
+set_sidebar_background("assets/bg.avif")
 
 
 with st.sidebar:
-    #st.markdown("<h1 style='text-align: center; color: orange;'>⚙️Configuration</h1>", unsafe_allow_html=True)
+    st.markdown("<h1 style='text-align: center; color: orange;'>⚙️Configuration</h1>", unsafe_allow_html=True)
 
     with st.container(border=True):
         st.subheader(":blue[Model : ]")
