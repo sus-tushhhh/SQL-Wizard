@@ -154,7 +154,7 @@ def rollback_sql():
 
 def commit_sql():
     conn.commit()
-    conn.commit()
+    #conn.commit()
 
 
 def execute_sql(sql_query):
