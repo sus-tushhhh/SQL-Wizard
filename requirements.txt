@@ -2,7 +2,6 @@ pandas
 streamlit
 langchain
 langchain-google-genai
-sqlite3
 
 
 
