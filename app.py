@@ -59,7 +59,7 @@ set_sidebar_background("assets/bg.avif")
 
 
 with st.sidebar:
-    st.header(":orange[⚙️Configuration]")
+    st.title(":orange[⚙️Configuration]", text_alignment="center")
 
     with st.container(border=True):
         st.subheader(":blue[Model : ]")
