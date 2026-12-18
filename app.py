@@ -59,7 +59,7 @@ set_sidebar_background("assets/bg.avif")
 
 
 with st.sidebar:
-    st.markdown("<h1 style='text-align: center; color: orange;'>⚙️Configuration</h1>", unsafe_allow_html=True)
+    st.header(":orange[⚙️Configuration]", unsafe_allow_html=True)
 
     with st.container(border=True):
         st.subheader(":blue[Model : ]")
