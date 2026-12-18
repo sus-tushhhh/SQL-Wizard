@@ -25,7 +25,6 @@ def set_bg_from_local(image_file):
             background-size: cover;
             background-position: center;
             background-repeat: no-repeat;
-            background-attachment: fixed;
         }}
         </style>
         """,
